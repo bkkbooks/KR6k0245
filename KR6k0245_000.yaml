@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0245/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 梵網經懺悔行法
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X60/X60n1137.xml
+    old_id: X60n1137
+hash: sha256:ee12683f7f188ce967ca23aed3b0ba4e76a41eced91d9b97e6f5a6a510208ece

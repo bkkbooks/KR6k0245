@@ -1,0 +1,152 @@
+canonical_identifier: bkk:krp/KR6k0245/v1
+canonical_location: https://kanripo.org/bkk/KR6k0245/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 梵網經懺悔行法
+  identifiers:
+    alt_id:
+    - X60n1137
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X60/X60n1137.xml
+    old_id: X60n1137
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0245_000.yaml, hash: 'sha256:ee12683f7f188ce967ca23aed3b0ba4e76a41eced91d9b97e6f5a6a510208ece'}
+  - {seq: 1, filename: KR6k0245_001.yaml, hash: 'sha256:b0b7b344da30116d4059ad9616cba9b5577dd8f34134646bf7b4548ef4c19bfb'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0245_001.markers.yaml, hash: 'sha256:a220a67f08ab6ef8a2c19de9a7149f827a82c3997973e917a2a02be4ae8e5cc0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 4888
+  label: 梵網經懺悔行法
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-2
+    span:
+    - body
+    - 434
+    - 434
+  label: 一嚴道場
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-3
+    span:
+    - body
+    - 521
+    - 521
+  label: 二淨三業
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-4
+    span:
+    - body
+    - 677
+    - 677
+  label: 三香華供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-5
+    span:
+    - body
+    - 1060
+    - 1060
+  label: 四讚禮歸依
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-6
+    span:
+    - body
+    - 1612
+    - 1612
+  label: 五陳罪悔除
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-7
+    span:
+    - body
+    - 2167
+    - 2167
+  label: 六立願誦戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-8
+    span:
+    - body
+    - 2340
+    - 2340
+  label: 七苦到禮佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-9
+    span:
+    - body
+    - 2662
+    - 2662
+  label: 八重修願行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-10
+    span:
+    - body
+    - 3225
+    - 3225
+  label: 九旋遶自歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0245_X_001-mulu-11
+    span:
+    - body
+    - 3403
+    - 3403
+  label: 十坐念實相
+  type: mulu
+  level: 1
+hash: sha256:9829210a39b3e6862524df7bda5912af1cb2f13847e9e6db2f6c00bcc1fab86c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
