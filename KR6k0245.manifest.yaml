@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0245/v1
 canonical_location: https://kanripo.org/bkk/KR6k0245/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 梵網經懺悔行法
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0245_000.yaml, hash: 'sha256:ee12683f7f188ce967ca23aed3b0ba4e76a41eced91d9b97e6f5a6a510208ece'}
-  - {seq: 1, filename: KR6k0245_001.yaml, hash: 'sha256:4755ddb68ba7e0939ee79ff5de53864517387ca488aa1b5ad27f6db4fdb8e070'}
+  - {seq: 1, filename: KR6k0245_001.yaml, hash: 'sha256:8f98522f15a639509dfdc1af4615f7388650dc17f21a27c6fcfe57af6f2d317a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0245_000.markers.yaml, hash: 'sha256:3b46d8e661c90c65f3a41b77a2031118f1427a480bab7ca6e602dfcbf0e2d833'}
-  - {seq: 1, role: markers, filename: assets/KR6k0245_001.markers.yaml, hash: 'sha256:6f1bc4e5c237b74f96a520cc62771c388e056ddc1d3df4e369598f30c0e50927'}
+  - {seq: 1, role: markers, filename: assets/KR6k0245_001.markers.yaml, hash: 'sha256:bf7985a22e909f2854805df1692251a868f3a89a3b6f857d85ce515bc4bd00a2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -147,4 +147,7 @@ table_of_contents:
   label: 十坐念實相
   type: mulu
   level: 1
-hash: sha256:980b9533d7d1e7ed8b351555a57e4d426cc3d34ed626bdd66d596e88d7299297
+hash: sha256:c52974a0f4dc5da6d480d460a94a57f5f59d7d9f338419528f0954f6dc049b96
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
